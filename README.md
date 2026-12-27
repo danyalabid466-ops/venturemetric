@@ -2,7 +2,13 @@
 
 VentureMetric is an independent, free financial-modelling toolkit for business students, aspiring founders and small businesses. Founded by Danyal Khan, Peshawar, Pakistan.
 
-## Product
+## Product family
+
+- **VM 1 (main platform)** — `index.html`: original business modelling workspace, brand homepage, links to all products.
+- **VM 2 (expanded workspace)** — `VentureMetric-2.0.html`: Business, Capital, Research, Macro, Pitch, Ledger, and Academy. Individual products are directly accessible by their URL hash, e.g. `#capital`.
+- Both versions are static and browser-based. VM 2 uses a separate local-storage namespace. The World Bank integration requests public indicator data on demand and may be unavailable if the external API is offline. Research uses supplied numbers, not a real-time market feed. Pitch is template-based and Ledger is not full accounting software.
+
+## VM 1 product
 
 Nine transparent models: profitability, break-even, product pricing, startup costs, cash runway, simple return, scenario analysis, payback and simplified DCF valuation. Each model exposes its assumptions and formulas. Reports can be exported as CSV or printed/saved as PDF. Currency settings change display units only; they do not convert amounts.
 
