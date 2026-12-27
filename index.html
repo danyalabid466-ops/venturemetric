@@ -10,18 +10,20 @@
 <link rel="stylesheet" href="styles.css">
 <script src="finance.js" defer></script>
 <script src="app.js" defer></script>
-</head>
+<style>
+.vm-family{scroll-margin-top:85px}.vm-family .section-top{align-items:center}.vm-family-root,.vm-family-hub{display:flex;align-items:center;justify-content:space-between;gap:18px;border-radius:14px;padding:22px 26px}.vm-family-root{background:#103b32;color:white}.vm-family-root strong,.vm-family-hub strong{display:block;font-size:20px;letter-spacing:-.4px}.vm-family-root span,.vm-family-hub span{display:block;font-size:13px;opacity:.85;margin-top:3px}.vm-family-root a{color:#c3f08a;font-weight:650;text-decoration:none;white-space:nowrap}.vm-family-hub{border:1px solid #b5c8bb;background:#edf3eb;color:#123e32}.vm-family-hub a{color:#22675b;font-weight:650;text-decoration:none;white-space:nowrap}.vm-family-line{height:22px;width:2px;margin:0 auto;background:#b6cbbd}.vm-family-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}.vm-family-tile{position:relative;display:flex;align-items:flex-start;flex-direction:column;gap:6px;padding:18px;min-height:136px;border:1px solid #dbe5dc;background:white;border-radius:12px;text-decoration:none;color:#173a31;transition:.15s}.vm-family-icon{background:#e8f2e5;color:#22675b;width:32px;height:32px;display:grid;place-items:center;border-radius:8px;font-size:18px}.vm-family-tile strong{font-size:16px}.vm-family-tile span:not(.vm-family-icon):not(.vm-family-arrow){font-size:13px;color:#61766c;line-height:1.4}.vm-family-arrow{position:absolute;top:18px;right:16px;color:#22675b}.vm-family-tile:hover{border-color:#83b294;transform:translateY(-2px)}@media(max-width:850px){.vm-family-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.vm-family-root,.vm-family-hub{align-items:flex-start;flex-direction:column;padding:16px}.vm-family-grid{gap:8px}.vm-family-tile{padding:12px}.vm-family-arrow{right:10px;top:12px}.vm-family .section-top{align-items:flex-start}}
+</style></head>
 <body>
 <a class="skip" href="#workspace">Skip to calculator</a>
 <header class="topbar">
 <a class="brand" href="#top" aria-label="VentureMetric home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>VentureMetric<span class="period">.</span></a>
-<nav aria-label="Main navigation"><a href="#workspace">Workspace</a><a href="#methodology">Methods</a><a href="#about">About</a></nav>
-<a class="top-action" href="#workspace">Open workspace <span aria-hidden="true">↗</span></a>
+<nav aria-label="Main navigation"><a href="#family">VM family</a><a href="#workspace">VM 1 tools</a><a href="#methodology">Methods</a><a href="#about">About</a></nav>
+<a class="top-action" href="#workspace">VM 1 workspace <span aria-hidden="true">↗</span></a>
 </header>
 <main id="top">
 <section class="hero">
 <div class="hero-inner">
-<div class="hero-copy"><div class="eyebrow"><span class="status-dot"></span> FREE BUSINESS PLANNING TOOLS</div><h1>Know your numbers.<br><em>Build with clarity.</em></h1><p>Make your next business decision with a clearer picture of the numbers. Model your costs, price your products and understand your path to profitability.</p><div class="hero-actions"><a class="button primary" href="#workspace">Start modelling <span aria-hidden="true">→</span></a><a class="plain-link" href="#methodology">Explore our methods</a></div><div class="hero-trust">No account required <span>·</span> No data collection by the app</div></div>
+<div class="hero-copy"><div class="eyebrow"><span class="status-dot"></span> VENTUREMETRIC · VM 1</div><h1>Know your numbers.<br><em>Build with clarity.</em></h1><p>Free financial tools for founders, students and businesses. Start with VM 1’s original business models or explore the expanded VM 2 product family.</p><div class="hero-actions"><a class="button primary" href="#workspace">Start modelling <span aria-hidden="true">→</span></a><a class="plain-link" href="./VentureMetric-2.0.html">Explore VM 2 →</a></div><div class="hero-trust">No account required <span>·</span> No data collection by the app</div></div>
 <div class="hero-visual" aria-label="Illustrative business model showing example revenue, expenses and profit">
 <div class="preview-top"><div><span class="cap">MODEL PREVIEW</span><h3>Monthly performance</h3></div><span class="pill">Example data</span></div>
 <div class="preview-value"><span>Operating profit</span><strong>PKR 145,000</strong></div>
@@ -34,8 +36,21 @@
 </div>
 </div>
 </section>
+<section class="section vm-family" id="family" aria-labelledby="family-title">
+<div class="section-top"><div><div class="eyebrow dark">THE VENTUREMETRIC FAMILY</div><h2 id="family-title">One brand. More ways to work.</h2><p>VM 1 is our original business-planning toolkit. VM 2 brings seven specialised products into one connected financial workspace.</p></div><a class="button primary" href="./VentureMetric-2.0.html">Open VM 2 ↗</a></div>
+<div class="vm-family-root"><div><strong>VentureMetric · VM 1</strong><span>Main platform and original nine tools</span></div><a href="#workspace">Open original workspace →</a></div>
+<div class="vm-family-line" aria-hidden="true"></div><div class="vm-family-hub"><div><strong>VM 2</strong><span>Expanded financial workspace</span></div><a href="./VentureMetric-2.0.html">Explore workspace →</a></div>
+<div class="vm-family-grid">
+<a class="vm-family-tile" href="./VentureMetric-2.0.html#business"><span class="vm-family-icon" aria-hidden="true">▥</span><strong>VM Business</strong><span>Pricing, profitability and business planning</span><span class="vm-family-arrow" aria-hidden="true">↗</span></a>
+<a class="vm-family-tile" href="./VentureMetric-2.0.html#capital"><span class="vm-family-icon" aria-hidden="true">↗</span><strong>VM Capital</strong><span>Investment banking and valuation models</span><span class="vm-family-arrow" aria-hidden="true">↗</span></a>
+<a class="vm-family-tile" href="./VentureMetric-2.0.html#research"><span class="vm-family-icon" aria-hidden="true">◫</span><strong>VM Research</strong><span>Financial ratios and company comparison</span><span class="vm-family-arrow" aria-hidden="true">↗</span></a>
+<a class="vm-family-tile" href="./VentureMetric-2.0.html#macro"><span class="vm-family-icon" aria-hidden="true">◎</span><strong>VM Macro</strong><span>Economic indicators and country data</span><span class="vm-family-arrow" aria-hidden="true">↗</span></a>
+<a class="vm-family-tile" href="./VentureMetric-2.0.html#pitch"><span class="vm-family-icon" aria-hidden="true">▤</span><strong>VM Pitch</strong><span>Investor presentation generator</span><span class="vm-family-arrow" aria-hidden="true">↗</span></a>
+<a class="vm-family-tile" href="./VentureMetric-2.0.html#ledger"><span class="vm-family-icon" aria-hidden="true">≡</span><strong>VM Ledger</strong><span>Transactions, inventory and invoices</span><span class="vm-family-arrow" aria-hidden="true">↗</span></a>
+<a class="vm-family-tile" href="./VentureMetric-2.0.html#academy"><span class="vm-family-icon" aria-hidden="true">◇</span><strong>VM Academy</strong><span>Finance and interview practice</span><span class="vm-family-arrow" aria-hidden="true">↗</span></a>
+</div></section>
 <section id="workspace" class="workspace section">
-<div class="section-top"><div><div class="eyebrow dark">VENTUREMETRIC WORKSPACE</div><h2>Model your business.</h2><p>Choose a financial tool and change the assumptions to see the results instantly.</p></div><div class="currency"><label for="currency">Currency</label><select id="currency"><option value="PKR">PKR — Pakistani rupee</option><option value="USD">USD — US dollar</option><option value="EUR">EUR — Euro</option><option value="GBP">GBP — British pound</option></select><small>Display only, no conversion</small></div></div>
+<div class="section-top"><div><div class="eyebrow dark">VM 1 · ORIGINAL WORKSPACE</div><h2>Model your business.</h2><p>Choose a financial tool and change the assumptions to see the results instantly.</p></div><div class="currency"><label for="currency">Currency</label><select id="currency"><option value="PKR">PKR — Pakistani rupee</option><option value="USD">USD — US dollar</option><option value="EUR">EUR — Euro</option><option value="GBP">GBP — British pound</option></select><small>Display only, no conversion</small></div></div>
 <div class="workspace-grid">
 <aside class="tool-nav" aria-label="Financial tools"><span class="cap">FINANCIAL TOOLS</span><div id="tools"></div><div class="sidebar-note"><strong>Your data stays here.</strong><p>All calculations happen locally in your browser.</p></div></aside>
 <div class="tool-main"><div class="panel" id="calculator"></div><div class="panel formula-panel" id="formula"></div></div>
@@ -49,7 +64,7 @@
 <div class="founder"><span class="founder-mark" aria-hidden="true">VM</span><div><strong>Founded by Danyal Khan</strong><p>Peshawar, Pakistan</p><span>Independent project · 2026</span></div></div>
 </section>
 </main>
-<footer><div><a class="brand" href="#top"><span class="mark"><i></i><i></i><i></i></span>VentureMetric<span class="period">.</span></a><p>Free, transparent financial models.</p></div><div class="footer-links"><a href="#workspace">Tools</a><a href="#methodology">Methodology</a><button id="privacy" class="text-button">Privacy</button></div><span>© 2026 VentureMetric</span></footer>
+<footer><div><a class="brand" href="#top"><span class="mark"><i></i><i></i><i></i></span>VentureMetric<span class="period">.</span></a><p>Free, transparent financial models.</p></div><div class="footer-links"><a href="#family">VM family</a><a href="#workspace">VM 1 tools</a><a href="./VentureMetric-2.0.html">VM 2</a><a href="#methodology">Methodology</a><button id="privacy" class="text-button">Privacy</button></div><span>© 2026 VentureMetric</span></footer>
 <dialog id="privacy-dialog"><h2>Privacy</h2><p>VentureMetric runs calculations on your device. The app does not send your inputs to a server or use tracking scripts. Your selected currency and calculator inputs are stored in your browser's local storage so you can resume later. You can clear them using the button below. The hosting provider may process standard access logs.</p><button id="clear-data" class="button secondary">Clear saved inputs</button> <form method="dialog" class="inline"><button class="button primary">Close</button></form></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 </body>
