@@ -1,0 +1,23 @@
+name: VentureMetric checks
+on:
+  push:
+    branches: [venturemetric-v2, main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test financial formulas
+        run: node --test finance.test.js vm-v2.test.cjs
+      - name: Install browser test dependency
+        run: npm install --no-save --package-lock=false playwright@1.56.1
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Test desktop, mobile, exports and live public data
+        run: node vm-browser.test.cjs
