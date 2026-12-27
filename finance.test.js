@@ -1,0 +1,15 @@
+const {test}=require('node:test'),assert=require('node:assert/strict');
+const {tools,compute,validate}=require('./finance.js');
+const defaults=id=>Object.fromEntries(tools.find(t=>t.id===id).fields.map(f=>[f.key,f.value]));
+const val=id=>compute(id,defaults(id)).value;
+test('profitability and example data',()=>{assert.equal(val('profit'),145000);assert.equal(compute('profit',{price:0,cost:10,units:1,fixed:10}).value,-20)});
+test('break-even rounds up and avoids division by zero',()=>{assert.equal(val('breakeven'),15);assert.equal(compute('breakeven',{price:10,cost:10,fixed:100}).value,null)});
+test('pricing uses margin not markup',()=>{assert.equal(val('pricing'),3000);assert.throws(()=>compute('pricing',{cost:20,margin:100}))});
+test('startup cost aggregation',()=>assert.equal(val('startup'),210000));
+test('cash runway and non-burning scenario',()=>{assert.equal(val('runway'),6);assert.equal(compute('runway',{cash:0,revenue:10,costs:10}).value,null)});
+test('ROI positive and negative',()=>{assert.equal(val('roi'),25);assert.equal(compute('roi',{initial:100,gain:-40}).value,-40);assert.equal(compute('roi',{initial:0,gain:1}).value,null)});
+test('scenario sensitivity',()=>{const r=compute('scenario',defaults('scenario'));assert.equal(r.value,145000);assert.equal(r.metrics[0].value,102500);assert.equal(r.metrics[2].value,187500)});
+test('payback',()=>{assert.equal(val('payback'),10);assert.equal(compute('payback',{initial:10,inflow:0,outflow:1}).value,null)});
+test('reject invalid values',()=>{assert.throws(()=>compute('profit',{price:1,cost:1,units:2.5,fixed:0}));assert.throws(()=>compute('profit',{price:null,cost:1,units:2,fixed:0}));assert.throws(()=>compute('profit',{price:Infinity,cost:1,units:2,fixed:0}));assert.throws(()=>compute('startup',{...defaults('startup'),stock:-10}))});
+test('all default inputs produce a finite primary result',()=>{for(const t of tools){assert.equal(validate(t,defaults(t.id)),'');assert.ok(Number.isFinite(val(t.id)))}});
+test('DCF discounts the cash flows and rejects invalid terminal assumptions',()=>{const r=compute('dcf',{fcf:100,growth:0,discount:10,terminal:0});assert.ok(Math.abs(r.value-1000)<1e-8);assert.equal(compute('dcf',{fcf:100,growth:0,discount:10,terminal:10}).value,null)});

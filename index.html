@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b302d">
+<meta name="description" content="Free financial modelling tools for founders, small businesses and students. Model profitability, pricing, break-even and cash runway privately.">
+<title>VentureMetric — Know your numbers.</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script src="finance.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#workspace">Skip to calculator</a>
+<header class="topbar">
+<a class="brand" href="#top" aria-label="VentureMetric home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>VentureMetric<span class="period">.</span></a>
+<nav aria-label="Main navigation"><a href="#workspace">Workspace</a><a href="#methodology">Methods</a><a href="#about">About</a></nav>
+<a class="top-action" href="#workspace">Open workspace <span aria-hidden="true">↗</span></a>
+</header>
+<main id="top">
+<section class="hero">
+<div class="hero-inner">
+<div class="hero-copy"><div class="eyebrow"><span class="status-dot"></span> FREE BUSINESS PLANNING TOOLS</div><h1>Know your numbers.<br><em>Build with clarity.</em></h1><p>Make your next business decision with a clearer picture of the numbers. Model your costs, price your products and understand your path to profitability.</p><div class="hero-actions"><a class="button primary" href="#workspace">Start modelling <span aria-hidden="true">→</span></a><a class="plain-link" href="#methodology">Explore our methods</a></div><div class="hero-trust">No account required <span>·</span> No data collection by the app</div></div>
+<div class="hero-visual" aria-label="Illustrative business model showing example revenue, expenses and profit">
+<div class="preview-top"><div><span class="cap">MODEL PREVIEW</span><h3>Monthly performance</h3></div><span class="pill">Example data</span></div>
+<div class="preview-value"><span>Operating profit</span><strong>PKR 145,000</strong></div>
+<div class="preview-chart">
+<div><small>Revenue</small><div class="track"><i style="width:100%;background:#22675b"></i></div><b>350,000</b></div>
+<div><small>Costs</small><div class="track"><i style="width:58.57%;background:#a7b8af"></i></div><b>205,000</b></div>
+<div><small>Profit</small><div class="track"><i style="width:41.43%;background:#c3f08a"></i></div><b>145,000</b></div>
+</div>
+<div class="preview-bottom"><div><span>Operating margin</span><strong>41.4%</strong></div><div><span>Break-even</span><strong>15 units</strong></div></div>
+</div>
+</div>
+</section>
+<section id="workspace" class="workspace section">
+<div class="section-top"><div><div class="eyebrow dark">VENTUREMETRIC WORKSPACE</div><h2>Model your business.</h2><p>Choose a financial tool and change the assumptions to see the results instantly.</p></div><div class="currency"><label for="currency">Currency</label><select id="currency"><option value="PKR">PKR — Pakistani rupee</option><option value="USD">USD — US dollar</option><option value="EUR">EUR — Euro</option><option value="GBP">GBP — British pound</option></select><small>Display only, no conversion</small></div></div>
+<div class="workspace-grid">
+<aside class="tool-nav" aria-label="Financial tools"><span class="cap">FINANCIAL TOOLS</span><div id="tools"></div><div class="sidebar-note"><strong>Your data stays here.</strong><p>All calculations happen locally in your browser.</p></div></aside>
+<div class="tool-main"><div class="panel" id="calculator"></div><div class="panel formula-panel" id="formula"></div></div>
+</div>
+</section>
+<section class="section methods" id="methodology">
+<div class="eyebrow dark">METHODOLOGY</div><h2>Built on transparent formulas.</h2><div class="method-grid" id="methods"></div><p class="disclaimer">These are simplified educational models, not forecasts or professional financial advice. Actual results depend on taxes, financing, market demand and other factors not captured in the inputs.</p>
+</section>
+<section class="about section" id="about">
+<div><div class="eyebrow">ABOUT VENTUREMETRIC</div><h2>Business maths, without barriers.</h2><p>VentureMetric is an independent digital project built to make practical financial planning accessible to students, aspiring entrepreneurs and small businesses.</p></div>
+<div class="founder"><span class="founder-mark" aria-hidden="true">VM</span><div><strong>Founded by Danyal Khan</strong><p>Peshawar, Pakistan</p><span>Independent project · 2026</span></div></div>
+</section>
+</main>
+<footer><div><a class="brand" href="#top"><span class="mark"><i></i><i></i><i></i></span>VentureMetric<span class="period">.</span></a><p>Free, transparent financial models.</p></div><div class="footer-links"><a href="#workspace">Tools</a><a href="#methodology">Methodology</a><button id="privacy" class="text-button">Privacy</button></div><span>© 2026 VentureMetric</span></footer>
+<dialog id="privacy-dialog"><h2>Privacy</h2><p>VentureMetric runs calculations on your device. The app does not send your inputs to a server or use tracking scripts. Your selected currency and calculator inputs are stored in your browser's local storage so you can resume later. You can clear them using the button below. The hosting provider may process standard access logs.</p><button id="clear-data" class="button secondary">Clear saved inputs</button> <form method="dialog" class="inline"><button class="button primary">Close</button></form></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
